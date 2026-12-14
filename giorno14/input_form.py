@@ -14,6 +14,6 @@ with ui.row().classes("w-10/12 justify-center m-auto"):
         ui.input("Sesso").classes("flex")
     with ui.row().classes("w-full justify-around"):
         ui.button("Invia").classes("flex-1")
-        ui.button("Annulla").classes("flex-1")
+        ui.button("Azzera").classes("flex-1")
         
 ui.run()
