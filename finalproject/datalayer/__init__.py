@@ -1,3 +1,3 @@
-from .repositories import RegionsRepository, CitiesRepository, ProvincesRepository
+from .repositories import RegionsRepository, CitiesRepository, ProvincesRepository, CompaniesRepository
 
-__all__ = ["RegionsRepository", "ProvincesRepository", "CitiesRepository"]
+__all__ = ["RegionsRepository", "ProvincesRepository", "CitiesRepository", "CompaniesRepository"]

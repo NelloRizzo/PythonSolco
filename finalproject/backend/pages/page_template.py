@@ -14,8 +14,8 @@ class PageTemplate:
         
     def _render_menu(self):
         with ui.row().classes("w-full items-center justify-center"):
-            ui.link("Home")
-            ui.link("Aziende")
+            ui.link("Home", "/")
+            ui.link("Aziende", "/companies")
     
     def _render_header(self):
         with ui.header(elevated=True).classes('m-auto items-center justify-between bg-blue-600 text-white w-10/12'):

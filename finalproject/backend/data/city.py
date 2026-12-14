@@ -30,7 +30,7 @@ class City:
     @province.setter
     def province(self, province: Province):
         self._province = province
-        
+
     @property
-    def city_and_province(self)->str:
+    def city_and_province(self) -> str:
         return f"{self._name} ({self._province.acronym})"

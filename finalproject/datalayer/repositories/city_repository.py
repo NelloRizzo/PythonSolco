@@ -28,7 +28,7 @@ class CitiesRepository(BaseRepository):
                 """
                 statement = select(DbCity).options(
                     joinedload(DbCity.province).joinedload(DbProvince.region)
-                )
+                ).order_by(DbCity.name)
                 cities = session.scalars(statement).all()
                 return [self._city_from_db(c) for c in cities]
             except Exception as ex:
