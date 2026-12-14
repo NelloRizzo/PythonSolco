@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La mia pagina</title>
+    <style>
+        h1 {
+            color: red;
+        }
+
+        img {
+            width: 250px;
+        }
+
+        img:hover {
+            transform: scale(2);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ciao a tutti</h1>
+    <h2>Ciao a tutti</h2>
+    <h3>Ciao a tutti</h3>
+    <p>Questo è un paragrafo di testo.</p>
+    <img src="genius.png">
+
+    <script>
+        h2 = document.getElementsByTagName('h2')[0]
+        h2.addEventListener('click', () => {
+            text = h2.innerText
+            h2.innerText = text.toUpperCase()
+        })
+    </script>
+</body>
+
+</html>
